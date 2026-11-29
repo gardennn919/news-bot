@@ -271,7 +271,8 @@
 "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867776&plink=ORI&cooper=NAVER",
 "https://www.hankyung.com/article/2026112755581",
 "https://www.etoday.co.kr/news/view/2654204",
-"https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289330&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news"
+"https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289330&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+"https://www.edaily.co.kr/News/Read?newsId=01722006645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
 ],
 "titles": [
 {
@@ -281,6 +282,10 @@
 {
 "t": "강릉찾은이대통령지방주도성장모범사례되길",
 "at": "2026-11-28T08:22:15.573578+00:00"
+},
+{
+"t": "민주당152명국회의원당내갈등끝내달라최민희도참여",
+"at": "2026-11-29T05:20:25.310753+00:00"
 }
 ],
 "chunks": [
@@ -328,6 +333,29 @@
 "장관과 이광재 국회 예산결산특별위원장 등을 만나 요청했던 2억4천만"
 ],
 "at": "2026-11-28T08:22:15.573578+00:00"
+},
+{
+"c": [
+"이건태 이광재 이광희 이기헌 이상식 이소영 이수진 이언주",
+"이광재 이광희 이기헌 이상식 이소영 이수진 이언주 이연희",
+"이광희 이기헌 이상식 이소영 이수진 이언주 이연희 이용선",
+"이기헌 이상식 이소영 이수진 이언주 이연희 이용선 이용우",
+"이상식 이소영 이수진 이언주 이연희 이용선 이용우 이인영",
+"이소영 이수진 이언주 이연희 이용선 이용우 이인영 이재강",
+"이수진 이언주 이연희 이용선 이용우 이인영 이재강 이재관",
+"이언주 이연희 이용선 이용우 이인영 이재강 이재관 이재정",
+"이연희 이용선 이용우 이인영 이재강 이재관 이재정 이정문",
+"이용선 이용우 이인영 이재강 이재관 이재정 이정문 이정헌",
+"이용우 이인영 이재강 이재관 이재정 이정문 이정헌 이주희",
+"이인영 이재강 이재관 이재정 이정문 이정헌 이주희 이학영",
+"이재강 이재관 이재정 이정문 이정헌 이주희 이학영 이해식",
+"이재관 이재정 이정문 이정헌 이주희 이학영 이해식 이훈기",
+"이재정 이정문 이정헌 이주희 이학영 이해식 이훈기 임문영",
+"이정문 이정헌 이주희 이학영 이해식 이훈기 임문영 임미애",
+"이정헌 이주희 이학영 이해식 이훈기 임문영 임미애 임오경",
+"이주희 이학영 이해식 이훈기 임문영 임미애 임오경 임호선"
+],
+"at": "2026-11-29T05:20:25.310753+00:00"
 }
 ]
 }
