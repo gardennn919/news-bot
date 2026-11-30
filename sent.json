@@ -290,7 +290,8 @@
 "https://view.asiae.co.kr/article/2026113011121808773",
 "https://www.edaily.co.kr/News/Read?newsId=02233686645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
 "https://www.khan.co.kr/article/202611301625001",
-"https://www.edaily.co.kr/News/Read?newsId=03575206645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+"https://www.edaily.co.kr/News/Read?newsId=03575206645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+"https://www.asiatoday.co.kr/kn/view.php?key=20261130010011676"
 ],
 "titles": [
 {
@@ -328,6 +329,10 @@
 {
 "t": "사실상물건너간예결위예산안합의수정안직회부수순종합",
 "at": "2026-11-30T08:30:37.878358+00:00"
+},
+{
+"t": "기후부미래대응기금26조94는평가기준없어",
+"at": "2026-11-30T09:18:15.049914+00:00"
 }
 ],
 "chunks": [
@@ -512,6 +517,26 @@
 "회의를 주재하고 있다.(사진=연합뉴스 정치권에 따르면 예결위 여야 간사인"
 ],
 "at": "2026-11-30T08:30:37.878358+00:00"
+},
+{
+"c": [
+"관련해 주기적으로 철저히 실적을 점검하고 평가하는 시스템이 필요하다\"며",
+"국회 예결위원장은 예결소위에서 미래대응기금 사업과 관련해 주기적으로 철저히",
+"미래대응기금 문제를 많은 여야 의원들이 제기했고 이 문제에",
+"미래대응기금 사업과 관련해 주기적으로 철저히 실적을 점검하고 평가하는",
+"사업과 관련해 주기적으로 철저히 실적을 점검하고 평가하는 시스템이",
+"시스템이 필요하다\"며 미래대응기금 문제를 많은 여야 의원들이 제기했고",
+"실적을 점검하고 평가하는 시스템이 필요하다\"며 미래대응기금 문제를 많은",
+"예결소위에서 미래대응기금 사업과 관련해 주기적으로 철저히 실적을 점검하고",
+"예결위원장은 예결소위에서 미래대응기금 사업과 관련해 주기적으로 철저히 실적을",
+"이광재 국회 예결위원장은 예결소위에서 미래대응기금 사업과 관련해 주기적으로",
+"점검하고 평가하는 시스템이 필요하다\"며 미래대응기금 문제를 많은 여야",
+"주기적으로 철저히 실적을 점검하고 평가하는 시스템이 필요하다\"며 미래대응기금",
+"철저히 실적을 점검하고 평가하는 시스템이 필요하다\"며 미래대응기금 문제를",
+"평가하는 시스템이 필요하다\"며 미래대응기금 문제를 많은 여야 의원들이",
+"필요하다\"며 미래대응기금 문제를 많은 여야 의원들이 제기했고 이"
+],
+"at": "2026-11-30T09:18:15.049914+00:00"
 }
 ]
 }
