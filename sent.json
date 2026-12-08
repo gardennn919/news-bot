@@ -650,7 +650,10 @@
 "https://www.news1.kr/economy/env-policy/6380060",
 "https://www.etnews.com/20261208000450",
 "https://www.chosun.com/economy/economy_general/2026/12/08/6MFNE2PA3NFIJEXFBUBWRC2CPA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-"https://www.edaily.co.kr/News/Read?newsId=03945846645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+"https://www.edaily.co.kr/News/Read?newsId=03945846645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+"https://www.newspim.com/news/view/20261208001145",
+"https://www.newsis.com/view/NISX20261208_0003900862",
+"https://www.ajunews.com/view/20261208171807576"
 ],
 "titles": [
 {
@@ -764,6 +767,10 @@
 {
 "t": "하남동서울변환소증설협의안결국부결",
 "at": "2026-12-08T08:26:21.249316+00:00"
+},
+{
+"t": "주민동의못얻은동서울변환소전력망특별법으로사업추진",
+"at": "2026-12-08T08:28:23.360629+00:00"
 }
 ],
 "chunks": [
@@ -1334,6 +1341,30 @@
 "협의체를 꾸렸다 협의체는 약 3개월간 17차례 회의를 열어"
 ],
 "at": "2026-12-08T08:26:21.249316+00:00"
+},
+{
+"c": [
+"감일지구 주민대표와 한전 국회 이광재 의원실이 참여하는 동서울변환소",
+"국회 이광재 의원실이 참여하는 동서울변환소 협의체를 발족한 바",
+"기후부는 감일지구 주민대표와 한전 국회 이광재 의원실이 참여하는",
+"대체부지 및 주민 안전·환경영향에 대한 제3자 검증절차 주민",
+"동서울변환소 협의체를 발족한 바 있다 대체부지 및 주민",
+"및 주민 안전·환경영향에 대한 제3자 검증절차 주민 안전과",
+"바 있다 대체부지 및 주민 안전·환경영향에 대한 제3자",
+"발족한 바 있다 대체부지 및 주민 안전·환경영향에 대한",
+"안전·환경영향에 대한 제3자 검증절차 주민 안전과 생활환경 개선대책",
+"앞서 기후부는 감일지구 주민대표와 한전 국회 이광재 의원실이",
+"의원실이 참여하는 동서울변환소 협의체를 발족한 바 있다 대체부지",
+"이광재 의원실이 참여하는 동서울변환소 협의체를 발족한 바 있다",
+"있다 대체부지 및 주민 안전·환경영향에 대한 제3자 검증절차",
+"주민 동의 못 얻은 동서울변환소…전력망 특별법으로 사업 추진",
+"주민 안전·환경영향에 대한 제3자 검증절차 주민 안전과 생활환경",
+"주민대표와 한전 국회 이광재 의원실이 참여하는 동서울변환소 협의체를",
+"참여하는 동서울변환소 협의체를 발족한 바 있다 대체부지 및",
+"한전 국회 이광재 의원실이 참여하는 동서울변환소 협의체를 발족한",
+"협의체를 발족한 바 있다 대체부지 및 주민 안전·환경영향에"
+],
+"at": "2026-12-08T08:28:23.360629+00:00"
 }
 ]
 }
